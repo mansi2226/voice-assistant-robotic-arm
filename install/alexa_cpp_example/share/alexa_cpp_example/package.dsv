@@ -1,0 +1,8 @@
+source;share/alexa_cpp_example/hook/cmake_prefix_path.ps1
+source;share/alexa_cpp_example/hook/cmake_prefix_path.dsv
+source;share/alexa_cpp_example/hook/cmake_prefix_path.sh
+source;share/alexa_cpp_example/local_setup.bash
+source;share/alexa_cpp_example/local_setup.dsv
+source;share/alexa_cpp_example/local_setup.ps1
+source;share/alexa_cpp_example/local_setup.sh
+source;share/alexa_cpp_example/local_setup.zsh

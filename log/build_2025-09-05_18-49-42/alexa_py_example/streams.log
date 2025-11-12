@@ -1,0 +1,45 @@
+[0.808s] Invoking command in '/home/workspace/alexa/src/alexa_py_example': PYTHONPATH=/home/workspace/alexa/build/alexa_py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alexa_py_example build --build-base /home/workspace/alexa/build/alexa_py_example/build install --record /home/workspace/alexa/build/alexa_py_example/install.log --single-version-externally-managed install_data
+[0.973s] running egg_info
+[0.974s] creating ../../build/alexa_py_example/alexa_py_example.egg-info
+[0.974s] writing ../../build/alexa_py_example/alexa_py_example.egg-info/PKG-INFO
+[0.974s] writing dependency_links to ../../build/alexa_py_example/alexa_py_example.egg-info/dependency_links.txt
+[0.974s] writing entry points to ../../build/alexa_py_example/alexa_py_example.egg-info/entry_points.txt
+[0.974s] writing requirements to ../../build/alexa_py_example/alexa_py_example.egg-info/requires.txt
+[0.974s] writing top-level names to ../../build/alexa_py_example/alexa_py_example.egg-info/top_level.txt
+[0.974s] writing manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+[0.975s] reading manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+[0.975s] writing manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+[0.975s] running build
+[0.976s] running build_py
+[0.976s] creating /home/workspace/alexa/build/alexa_py_example/build
+[0.976s] creating /home/workspace/alexa/build/alexa_py_example/build/lib
+[0.976s] creating /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+[0.976s] copying alexa_py_example/parameter_node.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+[0.976s] copying alexa_py_example/__init__.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+[0.976s] copying alexa_py_example/subscriber_node.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+[0.976s] copying alexa_py_example/publisher_node.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+[0.976s] running install
+[0.976s] running install_lib
+[0.977s] creating /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+[0.977s] copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/parameter_node.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+[0.977s] copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/__init__.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+[0.977s] copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/subscriber_node.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+[0.977s] copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/publisher_node.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+[0.977s] byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/parameter_node.py to parameter_node.cpython-310.pyc
+[0.978s] byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/__init__.py to __init__.cpython-310.pyc
+[0.978s] byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/subscriber_node.py to subscriber_node.cpython-310.pyc
+[0.978s] byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/publisher_node.py to publisher_node.cpython-310.pyc
+[0.978s] running install_data
+[0.978s] creating /home/workspace/alexa/install/alexa_py_example/share/ament_index
+[0.978s] creating /home/workspace/alexa/install/alexa_py_example/share/ament_index/resource_index
+[0.978s] creating /home/workspace/alexa/install/alexa_py_example/share/ament_index/resource_index/packages
+[0.979s] copying resource/alexa_py_example -> /home/workspace/alexa/install/alexa_py_example/share/ament_index/resource_index/packages
+[0.979s] copying package.xml -> /home/workspace/alexa/install/alexa_py_example/share/alexa_py_example
+[0.979s] running install_egg_info
+[0.980s] Copying ../../build/alexa_py_example/alexa_py_example.egg-info to /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example-0.0.0-py3.10.egg-info
+[0.980s] running install_scripts
+[0.993s] Installing parameter_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+[0.994s] Installing publisher_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+[0.994s] Installing subscriber_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+[0.994s] writing list of installed files to '/home/workspace/alexa/build/alexa_py_example/install.log'
+[1.014s] Invoked command in '/home/workspace/alexa/src/alexa_py_example' returned '0': PYTHONPATH=/home/workspace/alexa/build/alexa_py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alexa_py_example build --build-base /home/workspace/alexa/build/alexa_py_example/build install --record /home/workspace/alexa/build/alexa_py_example/install.log --single-version-externally-managed install_data

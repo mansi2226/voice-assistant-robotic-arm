@@ -1,0 +1,477 @@
+[0.091s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.091s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x795d9de79cf0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x795d9df8ad10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x795d9df8ad10>>, mixin_verb=('build',))
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.250s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/workspace/alexa'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extension 'ignore'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extension 'ignore_ament_install'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extensions ['colcon_pkg']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extension 'colcon_pkg'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extensions ['colcon_meta']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extension 'colcon_meta'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extensions ['ros']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_controller) by extension 'ros'
+[0.267s] DEBUG:colcon.colcon_core.package_identification:Package 'src/alexa_controller' with type 'ros.ament_cmake' and name 'alexa_controller'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extensions ['ignore', 'ignore_ament_install']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extension 'ignore'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extension 'ignore_ament_install'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extensions ['colcon_pkg']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extension 'colcon_pkg'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extensions ['colcon_meta']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extension 'colcon_meta'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extensions ['ros']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_cpp_example) by extension 'ros'
+[0.268s] DEBUG:colcon.colcon_core.package_identification:Package 'src/alexa_cpp_example' with type 'ros.ament_cmake' and name 'alexa_cpp_example'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extensions ['ignore', 'ignore_ament_install']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extension 'ignore'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extension 'ignore_ament_install'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extensions ['colcon_pkg']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extension 'colcon_pkg'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extensions ['colcon_meta']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extension 'colcon_meta'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extensions ['ros']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_description) by extension 'ros'
+[0.270s] DEBUG:colcon.colcon_core.package_identification:Package 'src/alexa_description' with type 'ros.ament_cmake' and name 'alexa_description'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extension 'ignore'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extension 'ignore_ament_install'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extensions ['colcon_pkg']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extension 'colcon_pkg'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extensions ['colcon_meta']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extension 'colcon_meta'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extensions ['ros']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_moveit_config) by extension 'ros'
+[0.271s] DEBUG:colcon.colcon_core.package_identification:Package 'src/alexa_moveit_config' with type 'ros.ament_cmake' and name 'alexa_moveit_config'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extension 'ignore'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extension 'ignore_ament_install'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extensions ['colcon_pkg']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extension 'colcon_pkg'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extensions ['colcon_meta']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extension 'colcon_meta'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extensions ['ros']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_msgs) by extension 'ros'
+[0.272s] DEBUG:colcon.colcon_core.package_identification:Package 'src/alexa_msgs' with type 'ros.ament_cmake' and name 'alexa_msgs'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extension 'ignore_ament_install'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extensions ['colcon_pkg']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extension 'colcon_pkg'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extensions ['colcon_meta']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extension 'colcon_meta'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extensions ['ros']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/alexa_py_example) by extension 'ros'
+[0.273s] DEBUG:colcon.colcon_core.package_identification:Package 'src/alexa_py_example' with type 'ros.ament_python' and name 'alexa_py_example'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extensions ['colcon_meta']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extension 'colcon_meta'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extensions ['ros']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/arduiino_moveit) by extension 'ros'
+[0.273s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arduiino_moveit' with type 'ros.ament_cmake' and name 'arduiino_moveit'
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.274s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.294s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/workspace/alexa/install
+[0.294s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/workspace/my_robot/install
+[0.294s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/workspace/mici_ws/install
+[0.295s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/workspace/ros_ws/install
+[0.295s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/workspace/turtlebot3_ws/install
+[0.295s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 15 installed packages in /home/workspace/pico_ws/install
+[0.297s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 470 installed packages in /opt/ros/humble
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'cmake_target' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.339s] Level 5:colcon.colcon_core.verb:set package 'alexa_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.339s] DEBUG:colcon.colcon_core.verb:Building package 'alexa_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/alexa_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/alexa_controller', 'merge_install': False, 'path': '/home/workspace/alexa/src/alexa_controller', 'symlink_install': False, 'test_result_base': None}
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'cmake_target' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.340s] DEBUG:colcon.colcon_core.verb:Building package 'alexa_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/alexa_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/alexa_description', 'merge_install': False, 'path': '/home/workspace/alexa/src/alexa_description', 'symlink_install': False, 'test_result_base': None}
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'cmake_target' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.340s] Level 5:colcon.colcon_core.verb:set package 'alexa_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.340s] DEBUG:colcon.colcon_core.verb:Building package 'alexa_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/alexa_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/alexa_msgs', 'merge_install': False, 'path': '/home/workspace/alexa/src/alexa_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'cmake_target' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'cmake_clean_cache' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'cmake_clean_first' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'cmake_force_configure' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'ament_cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'catkin_cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_py_example' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.341s] DEBUG:colcon.colcon_core.verb:Building package 'alexa_py_example' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/alexa_py_example', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/alexa_py_example', 'merge_install': False, 'path': '/home/workspace/alexa/src/alexa_py_example', 'symlink_install': False, 'test_result_base': None}
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'cmake_target' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'arduiino_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.341s] DEBUG:colcon.colcon_core.verb:Building package 'arduiino_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/arduiino_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/arduiino_moveit', 'merge_install': False, 'path': '/home/workspace/alexa/src/arduiino_moveit', 'symlink_install': False, 'test_result_base': None}
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'cmake_target' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'cmake_clean_cache' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'cmake_clean_first' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'cmake_force_configure' from command line to 'False'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'ament_cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'catkin_cmake_args' from command line to 'None'
+[0.341s] Level 5:colcon.colcon_core.verb:set package 'alexa_cpp_example' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.342s] DEBUG:colcon.colcon_core.verb:Building package 'alexa_cpp_example' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/alexa_cpp_example', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/alexa_cpp_example', 'merge_install': False, 'path': '/home/workspace/alexa/src/alexa_cpp_example', 'symlink_install': False, 'test_result_base': None}
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'alexa_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.342s] DEBUG:colcon.colcon_core.verb:Building package 'alexa_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/workspace/alexa/build/alexa_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/workspace/alexa/install/alexa_moveit_config', 'merge_install': False, 'path': '/home/workspace/alexa/src/alexa_moveit_config', 'symlink_install': False, 'test_result_base': None}
+[0.342s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.343s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.343s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/workspace/alexa/src/alexa_description' with build type 'ament_cmake'
+[0.343s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/workspace/alexa/src/alexa_description'
+[0.347s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.347s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.347s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.357s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/workspace/alexa/src/alexa_msgs' with build type 'ament_cmake'
+[0.357s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/workspace/alexa/src/alexa_msgs'
+[0.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.358s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.368s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/workspace/alexa/src/alexa_controller' with build type 'ament_cmake'
+[0.368s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/workspace/alexa/src/alexa_controller'
+[0.368s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.368s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.379s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/workspace/alexa/src/alexa_py_example' with build type 'ament_python'
+[0.379s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_py_example', 'ament_prefix_path')
+[0.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_py_example/share/alexa_py_example/hook/ament_prefix_path.ps1'
+[0.381s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_py_example/share/alexa_py_example/hook/ament_prefix_path.dsv'
+[0.381s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_py_example/share/alexa_py_example/hook/ament_prefix_path.sh'
+[0.382s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.383s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.393s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/workspace/alexa/src/arduiino_moveit' with build type 'ament_cmake'
+[0.393s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/workspace/alexa/src/arduiino_moveit'
+[0.394s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.394s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.408s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_description -- -j12 -l12
+[0.412s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_msgs -- -j12 -l12
+[0.415s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_controller -- -j12 -l12
+[0.842s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/workspace/alexa/src/alexa_py_example'
+[0.842s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.842s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_description -- -j12 -l12
+[0.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_description
+[0.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_controller -- -j12 -l12
+[0.872s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_controller
+[0.877s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/arduiino_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/arduiino_moveit -- -j12 -l12
+[0.890s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_description)
+[0.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_msgs -- -j12 -l12
+[0.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_msgs
+[0.899s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_description
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description' for CMake module files
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description' for CMake config files
+[0.905s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_description', 'cmake_prefix_path')
+[0.906s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_description/share/alexa_description/hook/cmake_prefix_path.ps1'
+[0.907s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_description/share/alexa_description/hook/cmake_prefix_path.dsv'
+[0.909s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_description/share/alexa_description/hook/cmake_prefix_path.sh'
+[0.913s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/bin'
+[0.913s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/lib/pkgconfig/alexa_description.pc'
+[0.914s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/lib/python3.10/site-packages'
+[0.914s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/bin'
+[0.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.ps1'
+[0.916s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.dsv'
+[0.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.sh'
+[0.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.bash'
+[0.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.zsh'
+[0.923s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_description/share/colcon-core/packages/alexa_description)
+[0.924s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_description)
+[0.925s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description' for CMake module files
+[0.925s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description' for CMake config files
+[0.926s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_description', 'cmake_prefix_path')
+[0.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_description/share/alexa_description/hook/cmake_prefix_path.ps1'
+[0.927s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_description/share/alexa_description/hook/cmake_prefix_path.dsv'
+[0.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_description/share/alexa_description/hook/cmake_prefix_path.sh'
+[0.929s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/bin'
+[0.929s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/lib/pkgconfig/alexa_description.pc'
+[0.929s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/lib/python3.10/site-packages'
+[0.929s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_description/bin'
+[0.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.ps1'
+[0.931s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.dsv'
+[0.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.sh'
+[0.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.bash'
+[0.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_description/share/alexa_description/package.zsh'
+[0.934s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_description/share/colcon-core/packages/alexa_description)
+[0.935s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/workspace/alexa/src/alexa_moveit_config' with build type 'ament_cmake'
+[0.935s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/workspace/alexa/src/alexa_moveit_config'
+[0.936s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.936s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.944s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_controller)
+[0.945s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller' for CMake module files
+[0.945s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_controller
+[0.946s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller' for CMake config files
+[0.946s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_controller', 'cmake_prefix_path')
+[0.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/hook/cmake_prefix_path.ps1'
+[0.947s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/hook/cmake_prefix_path.dsv'
+[0.948s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/hook/cmake_prefix_path.sh'
+[0.949s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/bin'
+[0.949s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/lib/pkgconfig/alexa_controller.pc'
+[0.949s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/lib/python3.10/site-packages'
+[0.949s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/bin'
+[0.950s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.ps1'
+[0.951s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.dsv'
+[0.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.sh'
+[0.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.bash'
+[0.953s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.zsh'
+[0.953s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_controller/share/colcon-core/packages/alexa_controller)
+[0.954s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_controller)
+[0.954s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller' for CMake module files
+[0.954s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller' for CMake config files
+[0.955s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_controller', 'cmake_prefix_path')
+[0.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/hook/cmake_prefix_path.ps1'
+[0.955s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/hook/cmake_prefix_path.dsv'
+[0.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/hook/cmake_prefix_path.sh'
+[0.956s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/bin'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/lib/pkgconfig/alexa_controller.pc'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/lib/python3.10/site-packages'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_controller/bin'
+[0.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.ps1'
+[0.958s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.dsv'
+[0.958s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.sh'
+[0.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.bash'
+[0.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_controller/share/alexa_controller/package.zsh'
+[0.960s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_controller/share/colcon-core/packages/alexa_controller)
+[0.965s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/arduiino_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/arduiino_moveit -- -j12 -l12
+[0.966s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/arduiino_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/arduiino_moveit
+[0.970s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_moveit_config': CMAKE_PREFIX_PATH=/home/workspace/alexa/install/alexa_description:/home/workspace/ros_ws/install/navigation_m:/home/workspace/alexa/install/arduiino_moveit:/home/workspace/alexa/install/alexa_cpp_example:/home/workspace/alexa/install/alexa_msgs:/home/workspace/alexa/install/alexa_moveit_config:/home/workspace/alexa/install/alexa_controller:/home/workspace/my_robot/install/robot_description:/home/workspace/mici_ws/install/mici_launch:/home/workspace/mici_ws/install/mici_description:/home/workspace/mici_ws/install/mici_control:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace:/home/workspace/pico_ws/install/whycon:/home/workspace/pico_ws/install/swift_pico:/home/workspace/pico_ws/install/swift_pico_description:/home/workspace/pico_ws/install/rotors_swift_interface:/home/workspace/pico_ws/install/swift_msgs:/home/workspace/pico_ws/install/rotors_swift_gazebo:/home/workspace/pico_ws/install/rotors_swift_description:/home/workspace/pico_ws/install/rotors_control:/home/workspace/pico_ws/install/pid_tune:/home/workspace/pico_ws/install/pid_msg:/home/workspace/pico_ws/install/mav_comm:/home/workspace/pico_ws/install/mav_system_msgs:/home/workspace/pico_ws/install/mav_state_machine_msgs:/home/workspace/pico_ws/install/mav_planning_msgs:/home/workspace/pico_ws/install/mav_msgs:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_moveit_config -- -j12 -l12
+[0.980s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arduiino_moveit)
+[0.981s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit' for CMake module files
+[0.986s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit' for CMake config files
+[0.989s] Level 1:colcon.colcon_core.shell:create_environment_hook('arduiino_moveit', 'cmake_prefix_path')
+[0.990s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/hook/cmake_prefix_path.ps1'
+[0.992s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/hook/cmake_prefix_path.dsv'
+[0.993s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/arduiino_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/arduiino_moveit
+[0.994s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/hook/cmake_prefix_path.sh'
+[0.995s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/bin'
+[0.995s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/lib/pkgconfig/arduiino_moveit.pc'
+[0.995s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/lib/python3.10/site-packages'
+[0.996s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/bin'
+[0.996s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.ps1'
+[0.997s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.dsv'
+[0.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.sh'
+[0.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.bash'
+[0.999s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.zsh'
+[0.999s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/arduiino_moveit/share/colcon-core/packages/arduiino_moveit)
+[1.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arduiino_moveit)
+[1.000s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit' for CMake module files
+[1.001s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit' for CMake config files
+[1.001s] Level 1:colcon.colcon_core.shell:create_environment_hook('arduiino_moveit', 'cmake_prefix_path')
+[1.001s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/hook/cmake_prefix_path.ps1'
+[1.002s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/hook/cmake_prefix_path.dsv'
+[1.002s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/hook/cmake_prefix_path.sh'
+[1.003s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/bin'
+[1.003s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/lib/pkgconfig/arduiino_moveit.pc'
+[1.003s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/lib/python3.10/site-packages'
+[1.003s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/arduiino_moveit/bin'
+[1.004s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.ps1'
+[1.004s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.dsv'
+[1.005s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.sh'
+[1.005s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.bash'
+[1.006s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.zsh'
+[1.006s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/arduiino_moveit/share/colcon-core/packages/arduiino_moveit)
+[1.008s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_msgs)
+[1.009s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs' for CMake module files
+[1.010s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_msgs
+[1.011s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs' for CMake config files
+[1.011s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_msgs', 'cmake_prefix_path')
+[1.012s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/cmake_prefix_path.ps1'
+[1.014s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/cmake_prefix_path.dsv'
+[1.015s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/cmake_prefix_path.sh'
+[1.016s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/lib'
+[1.016s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_msgs', 'ld_library_path_lib')
+[1.017s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/ld_library_path_lib.ps1'
+[1.017s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/ld_library_path_lib.dsv'
+[1.018s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/ld_library_path_lib.sh'
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/bin'
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/lib/pkgconfig/alexa_msgs.pc'
+[1.019s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/lib/python3.10/site-packages'
+[1.020s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/bin'
+[1.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.ps1'
+[1.021s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.dsv'
+[1.022s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.sh'
+[1.022s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.bash'
+[1.023s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.zsh'
+[1.023s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_msgs/share/colcon-core/packages/alexa_msgs)
+[1.024s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_msgs)
+[1.024s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs' for CMake module files
+[1.024s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs' for CMake config files
+[1.025s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_msgs', 'cmake_prefix_path')
+[1.025s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/cmake_prefix_path.ps1'
+[1.025s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/cmake_prefix_path.dsv'
+[1.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/cmake_prefix_path.sh'
+[1.026s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/lib'
+[1.026s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_msgs', 'ld_library_path_lib')
+[1.027s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/ld_library_path_lib.ps1'
+[1.027s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/ld_library_path_lib.dsv'
+[1.028s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/hook/ld_library_path_lib.sh'
+[1.029s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/bin'
+[1.029s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/lib/pkgconfig/alexa_msgs.pc'
+[1.029s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/lib/python3.10/site-packages'
+[1.029s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_msgs/bin'
+[1.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.ps1'
+[1.030s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.dsv'
+[1.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.sh'
+[1.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.bash'
+[1.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/package.zsh'
+[1.032s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_msgs/share/colcon-core/packages/alexa_msgs)
+[1.033s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/workspace/alexa/src/alexa_cpp_example' with build type 'ament_cmake'
+[1.033s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/workspace/alexa/src/alexa_cpp_example'
+[1.033s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.034s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/workspace/alexa/install/alexa_description:/home/workspace/ros_ws/install/navigation_m:/home/workspace/alexa/install/arduiino_moveit:/home/workspace/alexa/install/alexa_cpp_example:/home/workspace/alexa/install/alexa_msgs:/home/workspace/alexa/install/alexa_moveit_config:/home/workspace/alexa/install/alexa_controller:/home/workspace/my_robot/install/robot_description:/home/workspace/mici_ws/install/mici_launch:/home/workspace/mici_ws/install/mici_description:/home/workspace/mici_ws/install/mici_control:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace:/home/workspace/pico_ws/install/whycon:/home/workspace/pico_ws/install/swift_pico:/home/workspace/pico_ws/install/swift_pico_description:/home/workspace/pico_ws/install/rotors_swift_interface:/home/workspace/pico_ws/install/swift_msgs:/home/workspace/pico_ws/install/rotors_swift_gazebo:/home/workspace/pico_ws/install/rotors_swift_description:/home/workspace/pico_ws/install/rotors_control:/home/workspace/pico_ws/install/pid_tune:/home/workspace/pico_ws/install/pid_msg:/home/workspace/pico_ws/install/mav_comm:/home/workspace/pico_ws/install/mav_system_msgs:/home/workspace/pico_ws/install/mav_state_machine_msgs:/home/workspace/pico_ws/install/mav_planning_msgs:/home/workspace/pico_ws/install/mav_msgs:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_moveit_config -- -j12 -l12
+[1.050s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_moveit_config': CMAKE_PREFIX_PATH=/home/workspace/alexa/install/alexa_description:/home/workspace/ros_ws/install/navigation_m:/home/workspace/alexa/install/arduiino_moveit:/home/workspace/alexa/install/alexa_cpp_example:/home/workspace/alexa/install/alexa_msgs:/home/workspace/alexa/install/alexa_moveit_config:/home/workspace/alexa/install/alexa_controller:/home/workspace/my_robot/install/robot_description:/home/workspace/mici_ws/install/mici_launch:/home/workspace/mici_ws/install/mici_description:/home/workspace/mici_ws/install/mici_control:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace:/home/workspace/pico_ws/install/whycon:/home/workspace/pico_ws/install/swift_pico:/home/workspace/pico_ws/install/swift_pico_description:/home/workspace/pico_ws/install/rotors_swift_interface:/home/workspace/pico_ws/install/swift_msgs:/home/workspace/pico_ws/install/rotors_swift_gazebo:/home/workspace/pico_ws/install/rotors_swift_description:/home/workspace/pico_ws/install/rotors_control:/home/workspace/pico_ws/install/pid_tune:/home/workspace/pico_ws/install/pid_msg:/home/workspace/pico_ws/install/mav_comm:/home/workspace/pico_ws/install/mav_system_msgs:/home/workspace/pico_ws/install/mav_state_machine_msgs:/home/workspace/pico_ws/install/mav_planning_msgs:/home/workspace/pico_ws/install/mav_msgs:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_moveit_config
+[1.055s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/build/alexa_cpp_example': CMAKE_PREFIX_PATH=/home/workspace/alexa/install/alexa_msgs:/home/workspace/ros_ws/install/navigation_m:/home/workspace/alexa/install/arduiino_moveit:/home/workspace/alexa/install/alexa_cpp_example:/home/workspace/alexa/install/alexa_moveit_config:/home/workspace/alexa/install/alexa_description:/home/workspace/alexa/install/alexa_controller:/home/workspace/my_robot/install/robot_description:/home/workspace/mici_ws/install/mici_launch:/home/workspace/mici_ws/install/mici_description:/home/workspace/mici_ws/install/mici_control:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace:/home/workspace/pico_ws/install/whycon:/home/workspace/pico_ws/install/swift_pico:/home/workspace/pico_ws/install/swift_pico_description:/home/workspace/pico_ws/install/rotors_swift_interface:/home/workspace/pico_ws/install/swift_msgs:/home/workspace/pico_ws/install/rotors_swift_gazebo:/home/workspace/pico_ws/install/rotors_swift_description:/home/workspace/pico_ws/install/rotors_control:/home/workspace/pico_ws/install/pid_tune:/home/workspace/pico_ws/install/pid_msg:/home/workspace/pico_ws/install/mav_comm:/home/workspace/pico_ws/install/mav_system_msgs:/home/workspace/pico_ws/install/mav_state_machine_msgs:/home/workspace/pico_ws/install/mav_planning_msgs:/home/workspace/pico_ws/install/mav_msgs:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12
+[1.065s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_moveit_config)
+[1.065s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config' for CMake module files
+[1.066s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/workspace/alexa/install/alexa_description:/home/workspace/ros_ws/install/navigation_m:/home/workspace/alexa/install/arduiino_moveit:/home/workspace/alexa/install/alexa_cpp_example:/home/workspace/alexa/install/alexa_msgs:/home/workspace/alexa/install/alexa_moveit_config:/home/workspace/alexa/install/alexa_controller:/home/workspace/my_robot/install/robot_description:/home/workspace/mici_ws/install/mici_launch:/home/workspace/mici_ws/install/mici_description:/home/workspace/mici_ws/install/mici_control:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace:/home/workspace/pico_ws/install/whycon:/home/workspace/pico_ws/install/swift_pico:/home/workspace/pico_ws/install/swift_pico_description:/home/workspace/pico_ws/install/rotors_swift_interface:/home/workspace/pico_ws/install/swift_msgs:/home/workspace/pico_ws/install/rotors_swift_gazebo:/home/workspace/pico_ws/install/rotors_swift_description:/home/workspace/pico_ws/install/rotors_control:/home/workspace/pico_ws/install/pid_tune:/home/workspace/pico_ws/install/pid_msg:/home/workspace/pico_ws/install/mav_comm:/home/workspace/pico_ws/install/mav_system_msgs:/home/workspace/pico_ws/install/mav_state_machine_msgs:/home/workspace/pico_ws/install/mav_planning_msgs:/home/workspace/pico_ws/install/mav_msgs:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/alexa_moveit_config
+[1.067s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config' for CMake config files
+[1.067s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_moveit_config', 'cmake_prefix_path')
+[1.068s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/hook/cmake_prefix_path.ps1'
+[1.069s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/hook/cmake_prefix_path.dsv'
+[1.069s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/hook/cmake_prefix_path.sh'
+[1.070s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/bin'
+[1.070s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/lib/pkgconfig/alexa_moveit_config.pc'
+[1.070s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/lib/python3.10/site-packages'
+[1.071s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/bin'
+[1.071s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.ps1'
+[1.072s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.dsv'
+[1.072s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.sh'
+[1.073s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.bash'
+[1.073s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.zsh'
+[1.074s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_moveit_config/share/colcon-core/packages/alexa_moveit_config)
+[1.075s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_moveit_config)
+[1.075s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config' for CMake module files
+[1.076s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config' for CMake config files
+[1.076s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_moveit_config', 'cmake_prefix_path')
+[1.076s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/hook/cmake_prefix_path.ps1'
+[1.077s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/hook/cmake_prefix_path.dsv'
+[1.078s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/hook/cmake_prefix_path.sh'
+[1.079s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/bin'
+[1.079s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/lib/pkgconfig/alexa_moveit_config.pc'
+[1.079s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/lib/python3.10/site-packages'
+[1.080s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_moveit_config/bin'
+[1.080s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.ps1'
+[1.081s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.dsv'
+[1.082s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.sh'
+[1.082s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.bash'
+[1.083s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_moveit_config/share/alexa_moveit_config/package.zsh'
+[1.084s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_moveit_config/share/colcon-core/packages/alexa_moveit_config)
+[1.370s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/workspace/alexa/src/alexa_py_example': PYTHONPATH=/home/workspace/alexa/build/alexa_py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alexa_py_example build --build-base /home/workspace/alexa/build/alexa_py_example/build install --record /home/workspace/alexa/build/alexa_py_example/install.log --single-version-externally-managed install_data
+[1.396s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/workspace/alexa/build/alexa_cpp_example' returned '2': CMAKE_PREFIX_PATH=/home/workspace/alexa/install/alexa_msgs:/home/workspace/ros_ws/install/navigation_m:/home/workspace/alexa/install/arduiino_moveit:/home/workspace/alexa/install/alexa_cpp_example:/home/workspace/alexa/install/alexa_moveit_config:/home/workspace/alexa/install/alexa_description:/home/workspace/alexa/install/alexa_controller:/home/workspace/my_robot/install/robot_description:/home/workspace/mici_ws/install/mici_launch:/home/workspace/mici_ws/install/mici_description:/home/workspace/mici_ws/install/mici_control:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace:/home/workspace/pico_ws/install/whycon:/home/workspace/pico_ws/install/swift_pico:/home/workspace/pico_ws/install/swift_pico_description:/home/workspace/pico_ws/install/rotors_swift_interface:/home/workspace/pico_ws/install/swift_msgs:/home/workspace/pico_ws/install/rotors_swift_gazebo:/home/workspace/pico_ws/install/rotors_swift_description:/home/workspace/pico_ws/install/rotors_control:/home/workspace/pico_ws/install/pid_tune:/home/workspace/pico_ws/install/pid_msg:/home/workspace/pico_ws/install/mav_comm:/home/workspace/pico_ws/install/mav_system_msgs:/home/workspace/pico_ws/install/mav_state_machine_msgs:/home/workspace/pico_ws/install/mav_planning_msgs:/home/workspace/pico_ws/install/mav_msgs:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12
+[1.397s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(alexa_cpp_example)
+[1.398s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example' for CMake module files
+[1.399s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example' for CMake config files
+[1.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('alexa_cpp_example', 'cmake_prefix_path')
+[1.400s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/hook/cmake_prefix_path.ps1'
+[1.401s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/hook/cmake_prefix_path.dsv'
+[1.401s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/hook/cmake_prefix_path.sh'
+[1.403s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example/lib'
+[1.403s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example/bin'
+[1.403s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example/lib/pkgconfig/alexa_cpp_example.pc'
+[1.403s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example/lib/python3.10/site-packages'
+[1.404s] Level 1:colcon.colcon_core.environment:checking '/home/workspace/alexa/install/alexa_cpp_example/bin'
+[1.404s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.ps1'
+[1.405s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.dsv'
+[1.406s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.sh'
+[1.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.bash'
+[1.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.zsh'
+[1.408s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/workspace/alexa/install/alexa_cpp_example/share/colcon-core/packages/alexa_cpp_example)
+[1.769s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.769s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.769s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[1.769s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.779s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.779s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.779s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.800s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.801s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/workspace/alexa/install/local_setup.ps1'
+[1.802s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/workspace/alexa/install/_local_setup_util_ps1.py'
+[1.805s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/workspace/alexa/install/setup.ps1'
+[1.808s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/workspace/alexa/install/local_setup.sh'
+[1.809s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/workspace/alexa/install/_local_setup_util_sh.py'
+[1.810s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/workspace/alexa/install/setup.sh'
+[1.814s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/workspace/alexa/install/local_setup.bash'
+[1.816s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/workspace/alexa/install/setup.bash'
+[1.820s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/workspace/alexa/install/local_setup.zsh'
+[1.821s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/workspace/alexa/install/setup.zsh'

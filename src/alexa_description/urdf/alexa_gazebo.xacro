@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<robot  name="alexa_description" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <gazebo>
+       <plugin filename ="libgazebo_ros2_control.so"  name="gazebo-ros2_control">
+            <robot_param>robot_description</robot_param>
+            <robot_param_node>robot_state_publisher</robot_param_node>
+            <parameters>$(find alexa_controller)/config/control.yaml</parameters>
+       </plugin>    
+    </gazebo>
+
+ </robot>   
+
+

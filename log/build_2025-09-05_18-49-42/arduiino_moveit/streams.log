@@ -1,0 +1,55 @@
+[0.207s] Invoking command in '/home/workspace/alexa/build/arduiino_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/alexa/install/alexa_py_example:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake /home/workspace/alexa/src/arduiino_moveit -DCMAKE_INSTALL_PREFIX=/home/workspace/alexa/install/arduiino_moveit
+[0.252s] -- The C compiler identification is GNU 11.4.0
+[0.299s] -- The CXX compiler identification is GNU 11.4.0
+[0.306s] -- Detecting C compiler ABI info
+[0.365s] -- Detecting C compiler ABI info - done
+[0.372s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.373s] -- Detecting C compile features
+[0.373s] -- Detecting C compile features - done
+[0.375s] -- Detecting CXX compiler ABI info
+[0.441s] -- Detecting CXX compiler ABI info - done
+[0.449s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.449s] -- Detecting CXX compile features
+[0.449s] -- Detecting CXX compile features - done
+[0.454s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.625s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.715s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.788s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.789s] -- Added test 'lint_cmake' to check CMake code style
+[0.789s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.790s] -- Added test 'xmllint' to check XML markup files
+[0.791s] -- Configuring done
+[0.792s] -- Generating done
+[0.793s] -- Build files have been written to: /home/workspace/alexa/build/arduiino_moveit
+[0.798s] Invoked command in '/home/workspace/alexa/build/arduiino_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/alexa/install/alexa_py_example:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake /home/workspace/alexa/src/arduiino_moveit -DCMAKE_INSTALL_PREFIX=/home/workspace/alexa/install/arduiino_moveit
+[0.799s] Invoking command in '/home/workspace/alexa/build/arduiino_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/alexa/install/alexa_py_example:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/arduiino_moveit -- -j12 -l12
+[0.834s] Invoked command in '/home/workspace/alexa/build/arduiino_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/alexa/install/alexa_py_example:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/arduiino_moveit -- -j12 -l12
+[0.836s] Invoking command in '/home/workspace/alexa/build/arduiino_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/alexa/install/alexa_py_example:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/arduiino_moveit
+[0.841s] -- Install configuration: ""
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/launch
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/launch/moveit.launch.py
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/ alexa_description.urdf.xacro
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/moveit_controllers.yaml
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/initial_positions.yaml
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/pilz_cartesian_limits.yaml
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/alexa_description.srdf
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/extra
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/kinamatic.yaml
+[0.841s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/joint_limits.yaml
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/package_run_dependencies/arduiino_moveit
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/parent_prefix_path/arduiino_moveit
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/ament_prefix_path.sh
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/ament_prefix_path.dsv
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/path.sh
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/path.dsv
+[0.842s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.bash
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.sh
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.zsh
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.dsv
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.dsv
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/packages/arduiino_moveit
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/cmake/arduiino_moveitConfig.cmake
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/cmake/arduiino_moveitConfig-version.cmake
+[0.843s] -- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.xml
+[0.845s] Invoked command in '/home/workspace/alexa/build/arduiino_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/alexa/install/alexa_py_example:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/workspace/alexa/build/arduiino_moveit

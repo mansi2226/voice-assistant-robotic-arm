@@ -1,0 +1,23 @@
+[ 50%] Built target action_server
+[ 75%] [32mBuilding CXX object CMakeFiles/simple_moveit_interface.dir/src/simple_moveit_interface.cpp.o[0m
+[100%] [32m[1mLinking CXX executable simple_moveit_interface[0m
+[100%] Built target simple_moveit_interface
+-- Install configuration: ""
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/lib/alexa_cpp_example/action_server
+-- Installing: /home/workspace/alexa/install/alexa_cpp_example/lib/alexa_cpp_example/simple_moveit_interface
+-- Set runtime path of "/home/workspace/alexa/install/alexa_cpp_example/lib/alexa_cpp_example/simple_moveit_interface" to ""
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/ament_index/resource_index/package_run_dependencies/alexa_cpp_example
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/ament_index/resource_index/parent_prefix_path/alexa_cpp_example
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/ament_prefix_path.sh
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/path.sh
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/path.dsv
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.bash
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.sh
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.zsh
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.dsv
+-- Installing: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.dsv
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/ament_index/resource_index/packages/alexa_cpp_example
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/cmake/alexa_cpp_exampleConfig.cmake
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/cmake/alexa_cpp_exampleConfig-version.cmake
+-- Up-to-date: /home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.xml

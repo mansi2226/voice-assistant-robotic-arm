@@ -1,0 +1,6 @@
+{
+  "package_name": "alexa_msgs",
+  "non_idl_tuples": [
+    "/home/workspace/alexa/src/alexa_msgs:action/Fibonacci.action"
+  ]
+}

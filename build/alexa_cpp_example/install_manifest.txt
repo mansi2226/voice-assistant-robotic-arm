@@ -1,0 +1,17 @@
+/home/workspace/alexa/install/alexa_cpp_example/lib/alexa_cpp_example/action_server
+/home/workspace/alexa/install/alexa_cpp_example/lib/alexa_cpp_example/simple_moveit_interface
+/home/workspace/alexa/install/alexa_cpp_example/share/ament_index/resource_index/package_run_dependencies/alexa_cpp_example
+/home/workspace/alexa/install/alexa_cpp_example/share/ament_index/resource_index/parent_prefix_path/alexa_cpp_example
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/ament_prefix_path.sh
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/ament_prefix_path.dsv
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/path.sh
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/environment/path.dsv
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.bash
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.sh
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.zsh
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/local_setup.dsv
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.dsv
+/home/workspace/alexa/install/alexa_cpp_example/share/ament_index/resource_index/packages/alexa_cpp_example
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/cmake/alexa_cpp_exampleConfig.cmake
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/cmake/alexa_cpp_exampleConfig-version.cmake
+/home/workspace/alexa/install/alexa_cpp_example/share/alexa_cpp_example/package.xml

@@ -1,0 +1,20 @@
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Krclcpp_action/rclcpp_action.hpp: No such file or directory
+    2 | #include [01;31m[K<rclcpp_action/rclcpp_action.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/action_server.dir/build.make:76: CMakeFiles/action_server.dir/src/action_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/action_server.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/simple_moveit_interface.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/simple_moveit_interface.cpp:43:29:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+   43 |     rclcpp::init(argc, argv)
+      |                             [01;31m[K^[m[K
+      |                             [32m[K;[m[K
+   44 |     [32m[Kstd[m[K::shared_ptr<rclcpp::Node> node = rclcpp::Node::make_shared("simple_moveit_interface");
+      |     [32m[K~~~[m[K                      
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/simple_moveit_interface.cpp:46:16:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+   46 |     move_robot([01;31m[Knode[m[K);
+      |                [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/simple_moveit_interface.dir/build.make:76: CMakeFiles/simple_moveit_interface.dir/src/simple_moveit_interface.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/simple_moveit_interface.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,28 @@
+-- Install configuration: ""
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/launch
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/launch/moveit.launch.py
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/ alexa_description.urdf.xacro
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/moveit_controllers.yaml
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/initial_positions.yaml
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/pilz_cartesian_limits.yaml
+-- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/alexa_description.srdf
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/alexa_description.ros2_control.xacro
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/extra
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/kinamatic.yaml
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/joint_limits.yaml
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/package_run_dependencies/arduiino_moveit
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/parent_prefix_path/arduiino_moveit
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/ament_prefix_path.sh
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/path.sh
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/path.dsv
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.bash
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.sh
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.zsh
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.dsv
+-- Installing: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.dsv
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/packages/arduiino_moveit
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/cmake/arduiino_moveitConfig.cmake
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/cmake/arduiino_moveitConfig-version.cmake
+-- Up-to-date: /home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.xml

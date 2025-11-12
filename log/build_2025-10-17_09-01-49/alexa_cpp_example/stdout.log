@@ -1,0 +1,3 @@
+[35m[1mConsolidate compiler generated dependencies of target simple_moveit_interface[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/action_server.dir/src/action_server.cpp.o[0m
+[ 75%] Built target simple_moveit_interface

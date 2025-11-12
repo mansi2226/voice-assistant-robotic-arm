@@ -1,0 +1,25 @@
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/launch/moveit.launch.py
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/ alexa_description.urdf.xacro
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/moveit_controllers.yaml
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/initial_positions.yaml
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/pilz_cartesian_limits.yaml
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/alexa_description.srdf
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/alexa_description.ros2_control.xacro
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/extra
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/kinamatic.yaml
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/config/joint_limits.yaml
+/home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/package_run_dependencies/arduiino_moveit
+/home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/parent_prefix_path/arduiino_moveit
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/ament_prefix_path.sh
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/ament_prefix_path.dsv
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/path.sh
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/environment/path.dsv
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.bash
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.sh
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.zsh
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/local_setup.dsv
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.dsv
+/home/workspace/alexa/install/arduiino_moveit/share/ament_index/resource_index/packages/arduiino_moveit
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/cmake/arduiino_moveitConfig.cmake
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/cmake/arduiino_moveitConfig-version.cmake
+/home/workspace/alexa/install/arduiino_moveit/share/arduiino_moveit/package.xml

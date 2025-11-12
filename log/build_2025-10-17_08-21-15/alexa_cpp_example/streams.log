@@ -1,0 +1,34 @@
+[0.030s] Invoking command in '/home/workspace/alexa/build/alexa_cpp_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12
+[0.315s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.315s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.316s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.316s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.316s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.316s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.316s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.348s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.349s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.376s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.449s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.489s] -- Found alexa_msgs: 0.0.0 (/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/cmake)
+[0.508s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.574s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.574s] -- Configured cppcheck include dirs: /home/workspace/alexa/src/alexa_cpp_example/include
+[0.574s] -- Configured cppcheck exclude dirs and/or files: 
+[0.574s] -- Added test 'lint_cmake' to check CMake code style
+[0.575s] -- Added test 'uncrustify' to check C / C++ code style
+[0.575s] -- Configured uncrustify additional arguments: 
+[0.576s] -- Added test 'xmllint' to check XML markup files
+[0.576s] -- Configuring done
+[0.586s] -- Generating done
+[0.590s] -- Build files have been written to: /home/workspace/alexa/build/alexa_cpp_example
+[0.616s] [35m[1mConsolidate compiler generated dependencies of target action_server[0m
+[0.634s] [ 50%] [32mBuilding CXX object CMakeFiles/action_server.dir/src/action_server.cpp.o[0m
+[0.787s] [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kalexa_msgs/alexa_msgs/action/fibonacci.hpp: No such file or directory
+[0.787s]     3 | #include [01;31m[K<alexa_msgs/alexa_msgs/action/fibonacci.hpp>[m[K
+[0.787s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.787s] compilation terminated.
+[0.794s] gmake[2]: *** [CMakeFiles/action_server.dir/build.make:76: CMakeFiles/action_server.dir/src/action_server.cpp.o] Error 1
+[0.794s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/action_server.dir/all] Error 2
+[0.794s] gmake: *** [Makefile:146: all] Error 2
+[0.797s] Invoked command in '/home/workspace/alexa/build/alexa_cpp_example' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12

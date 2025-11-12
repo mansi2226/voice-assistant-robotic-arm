@@ -1,0 +1,43 @@
+running egg_info
+creating ../../build/alexa_py_example/alexa_py_example.egg-info
+writing ../../build/alexa_py_example/alexa_py_example.egg-info/PKG-INFO
+writing dependency_links to ../../build/alexa_py_example/alexa_py_example.egg-info/dependency_links.txt
+writing entry points to ../../build/alexa_py_example/alexa_py_example.egg-info/entry_points.txt
+writing requirements to ../../build/alexa_py_example/alexa_py_example.egg-info/requires.txt
+writing top-level names to ../../build/alexa_py_example/alexa_py_example.egg-info/top_level.txt
+writing manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+reading manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+writing manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/workspace/alexa/build/alexa_py_example/build
+creating /home/workspace/alexa/build/alexa_py_example/build/lib
+creating /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+copying alexa_py_example/parameter_node.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+copying alexa_py_example/__init__.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+copying alexa_py_example/subscriber_node.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+copying alexa_py_example/publisher_node.py -> /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example
+running install
+running install_lib
+creating /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/parameter_node.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/__init__.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/subscriber_node.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+copying /home/workspace/alexa/build/alexa_py_example/build/lib/alexa_py_example/publisher_node.py -> /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example
+byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/parameter_node.py to parameter_node.cpython-310.pyc
+byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/subscriber_node.py to subscriber_node.cpython-310.pyc
+byte-compiling /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example/publisher_node.py to publisher_node.cpython-310.pyc
+running install_data
+creating /home/workspace/alexa/install/alexa_py_example/share/ament_index
+creating /home/workspace/alexa/install/alexa_py_example/share/ament_index/resource_index
+creating /home/workspace/alexa/install/alexa_py_example/share/ament_index/resource_index/packages
+copying resource/alexa_py_example -> /home/workspace/alexa/install/alexa_py_example/share/ament_index/resource_index/packages
+copying package.xml -> /home/workspace/alexa/install/alexa_py_example/share/alexa_py_example
+running install_egg_info
+Copying ../../build/alexa_py_example/alexa_py_example.egg-info to /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example-0.0.0-py3.10.egg-info
+running install_scripts
+Installing parameter_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+Installing publisher_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+Installing subscriber_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+writing list of installed files to '/home/workspace/alexa/build/alexa_py_example/install.log'

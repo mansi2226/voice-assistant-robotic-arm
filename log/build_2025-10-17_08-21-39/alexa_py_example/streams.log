@@ -1,0 +1,23 @@
+[0.765s] Invoking command in '/home/workspace/alexa/src/alexa_py_example': PYTHONPATH=/home/workspace/alexa/build/alexa_py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alexa_py_example build --build-base /home/workspace/alexa/build/alexa_py_example/build install --record /home/workspace/alexa/build/alexa_py_example/install.log --single-version-externally-managed install_data
+[1.002s] running egg_info
+[1.002s] writing ../../build/alexa_py_example/alexa_py_example.egg-info/PKG-INFO
+[1.002s] writing dependency_links to ../../build/alexa_py_example/alexa_py_example.egg-info/dependency_links.txt
+[1.003s] writing entry points to ../../build/alexa_py_example/alexa_py_example.egg-info/entry_points.txt
+[1.003s] writing requirements to ../../build/alexa_py_example/alexa_py_example.egg-info/requires.txt
+[1.003s] writing top-level names to ../../build/alexa_py_example/alexa_py_example.egg-info/top_level.txt
+[1.004s] reading manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+[1.004s] writing manifest file '../../build/alexa_py_example/alexa_py_example.egg-info/SOURCES.txt'
+[1.005s] running build
+[1.005s] running build_py
+[1.005s] running install
+[1.005s] running install_lib
+[1.006s] running install_data
+[1.006s] running install_egg_info
+[1.008s] removing '/home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example-0.0.0-py3.10.egg-info' (and everything under it)
+[1.008s] Copying ../../build/alexa_py_example/alexa_py_example.egg-info to /home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages/alexa_py_example-0.0.0-py3.10.egg-info
+[1.008s] running install_scripts
+[1.026s] Installing parameter_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+[1.026s] Installing publisher_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+[1.027s] Installing subscriber_node script to /home/workspace/alexa/install/alexa_py_example/lib/alexa_py_example
+[1.027s] writing list of installed files to '/home/workspace/alexa/build/alexa_py_example/install.log'
+[1.048s] Invoked command in '/home/workspace/alexa/src/alexa_py_example' returned '0': PYTHONPATH=/home/workspace/alexa/build/alexa_py_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/workspace/alexa/install/alexa_py_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alexa_py_example build --build-base /home/workspace/alexa/build/alexa_py_example/build install --record /home/workspace/alexa/build/alexa_py_example/install.log --single-version-externally-managed install_data

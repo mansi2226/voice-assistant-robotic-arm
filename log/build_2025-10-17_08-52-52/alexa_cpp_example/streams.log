@@ -1,0 +1,36 @@
+[0.016s] Invoking command in '/home/workspace/alexa/build/alexa_cpp_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12
+[0.040s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.193s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.224s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.226s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.231s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.239s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.248s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.273s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.275s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.289s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.325s] -- Found rclcpp_action: 16.0.14 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.348s] -- Found alexa_msgs: 0.0.0 (/home/workspace/alexa/install/alexa_msgs/share/alexa_msgs/cmake)
+[0.368s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[0.369s]   By not providing "Findmoveit-ros_planning_interface.cmake" in
+[0.369s]   CMAKE_MODULE_PATH this project has asked CMake to find a package
+[0.369s]   configuration file provided by "moveit-ros_planning_interface", but CMake
+[0.369s]   did not find one.
+[0.369s] 
+[0.369s]   Could not find a package configuration file provided by
+[0.369s]   "moveit-ros_planning_interface" with any of the following names:
+[0.369s] 
+[0.369s]     moveit-ros_planning_interfaceConfig.cmake
+[0.369s]     moveit-ros_planning_interface-config.cmake
+[0.369s] 
+[0.369s]   Add the installation prefix of "moveit-ros_planning_interface" to
+[0.370s]   CMAKE_PREFIX_PATH or set "moveit-ros_planning_interface_DIR" to a directory
+[0.370s]   containing one of the above files.  If "moveit-ros_planning_interface"
+[0.370s]   provides a separate development package or SDK, be sure it has been
+[0.370s]   installed.
+[0.370s] 
+[0.370s] [0m
+[0.370s] -- Configuring incomplete, errors occurred!
+[0.370s] See also "/home/workspace/alexa/build/alexa_cpp_example/CMakeFiles/CMakeOutput.log".
+[0.373s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.374s] Invoked command in '/home/workspace/alexa/build/alexa_cpp_example' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12

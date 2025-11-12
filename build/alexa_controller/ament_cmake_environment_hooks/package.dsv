@@ -1,0 +1,4 @@
+source;share/alexa_controller/local_setup.bash
+source;share/alexa_controller/local_setup.dsv
+source;share/alexa_controller/local_setup.sh
+source;share/alexa_controller/local_setup.zsh

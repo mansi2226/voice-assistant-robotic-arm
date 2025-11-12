@@ -1,0 +1,264 @@
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:10:47:[m[K [01;31m[Kerror: [m[K‘[01m[KNodeOptions[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+   10 |            explicit SimpleActionServer(const::[01;31m[KNodeOptions[m[K& options =rclcpp::NodeOptions()) : Node("simple_action_server", options)
+      |                                               [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:14:48:[m[K [01;31m[Kerror: [m[Kincomplete type ‘[01m[Kalexa_cpp_example::SimpleActionServer[m[K’ used in nested name specifier
+   14 |                 std;:bind(&SimpleActionServer::[01;31m[KcancelCallback[m[K, this ,_1),
+      |                                                [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:14:64:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ at top level
+   14 |               std;:bind(&SimpleActionServer::cancelCallback, [01;31m[Kthis[m[K ,_1),
+      |                                                              [01;31m[K^~~~[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:14:70:[m[K [01;31m[Kerror: [m[K‘[01m[K_1[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::placeholders::_1[m[K’?
+   14 |               std;:bind(&SimpleActionServer::cancelCallback, this ,[01;31m[K_1[m[K),
+      |                                                                    [01;31m[K^~[m[K
+      |                                                                    [32m[Kstd::placeholders::_1[m[K
+In file included from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+                 from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/usr/include/c++/11/functional:225:34:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::placeholders::_1[m[K’ declared here
+  225 |     extern const _Placeholder<1> [01;36m[K_1[m[K;
+      |                                  [01;36m[K^~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:14:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kbind[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::bind[m[K’?
+   14 |                 std;:[01;31m[Kbind[m[K(&SimpleActionServer::cancelCallback, this ,_1),
+      |                      [01;31m[K^~~~[m[K
+      |                      [32m[Kstd::bind[m[K
+In file included from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+                 from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/usr/include/c++/11/functional:813:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::bind[m[K’ declared here
+  813 |     [01;36m[Kbind[m[K(_Func&& __f, _BoundArgs&&... __args)
+      |     [01;36m[K^~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:14:72:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[Ktype name[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   14 |               std;:bind(&SimpleActionServer::cancelCallback, this ,_1[01;31m[K)[m[K,
+      |                                                                      [01;31m[K^[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:15:21:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K;[m[K’ token
+   15 |                 std:[01;31m[K;[m[Kbind(&SimpleActionServer::acceptedCallback, this, _1)
+      |                     [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:15:17:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[Kstd[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   15 |                 [01;31m[Kstd[m[K:;bind(&SimpleActionServer::acceptedCallback, this, _1)
+      |                 [01;31m[K^~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:15:27:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K&[m[K’ token
+   15 |                 std:;bind([01;31m[K&[m[KSimpleActionServer::acceptedCallback, this, _1)
+      |                           [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:15:28:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’
+   15 |                 std:;bind(&[01;31m[KSimpleActionServer[m[K::acceptedCallback, this, _1)
+      |                            [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:15:22:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[Kbind[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   15 |                 std:;[01;31m[Kbind[m[K(&SimpleActionServer::acceptedCallback, this, _1)
+      |                      [01;31m[K^~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:15:74:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   15 |              std:;bind(&SimpleActionServer::acceptedCallback, this, _1[01;31m[K)[m[K
+      |                                                                       [01;31m[K^[m[K
+      |                                                                        [32m[K;[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:17:15:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+   17 |               [01;31m[K)[m[K;
+      |               [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:18:15:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kdo[m[K’
+   18 |               [01;31m[KRCLCPP_INFO[m[K(rclcpp::get_logger("rclcpp"), "starting the action server");
+      |               [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:18:15:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kwhile[m[K’
+   18 |               [01;31m[KRCLCPP_INFO[m[K(rclcpp::get_logger("rclcpp"), "starting the action server");
+      |               [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:20:12:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+   20 |            [01;31m[K)[m[K
+      |            [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:25:60:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ does not name a type
+   25 |             rclcpp_action::GoalResponse goalCallback(const [01;31m[Krclcpp[m[K-action::GoalUUID& uuid, sstd::shared_ptr<const alexa_msga::action::Fibonacci::Goal> goal){
+      |                                                            [01;31m[K^~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:25:66:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K-[m[K’ token
+   25 |        rclcpp_action::GoalResponse goalCallback(const rclcpp[01;31m[K-[m[Kaction::GoalUUID& uuid, sstd::shared_ptr<const alexa_msga::action::Fibonacci::Goal> goal){
+      |                                                             [01;31m[K^[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd[m[K’ does not name a type
+   32 |             void acceptedCallback(const [01;31m[Kstd[m[K;:shared_ptr<rclcpp_action;:serverGoalHandle<alexa_msgs::action::Fibonacci>> goal_handle){
+      |                                         [01;31m[K^~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   32 |             void acceptedCallback[34m[K([m[Kconst std[01;31m[K;[m[K:shared_ptr<rclcpp_action;:serverGoalHandle<alexa_msgs::action::Fibonacci>> goal_handle){
+      |                                  [34m[K~[m[K         [01;31m[K^[m[K
+      |                                            [32m[K)[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kshared_ptr[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::shared_ptr[m[K’?
+   32 |             void acceptedCallback(const std;:[01;31m[Kshared_ptr[m[K<rclcpp_action;:serverGoalHandle<alexa_msgs::action::Fibonacci>> goal_handle){
+      |                                              [01;31m[K^~~~~~~~~~[m[K
+      |                                              [32m[Kstd::shared_ptr[m[K
+In file included from [01m[K/usr/include/c++/11/bits/shared_ptr.h:53[m[K,
+                 from [01m[K/usr/include/c++/11/memory:77[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:319:11:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr[m[K’ declared here
+  319 |     class [01;36m[Kshared_ptr[m[K;
+      |           [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:70:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K;[m[K’ token
+   32 |    void acceptedCallback(const std;:shared_ptr<rclcpp_action[01;31m[K;[m[K:serverGoalHandle<alexa_msgs::action::Fibonacci>> goal_handle){
+      |                                                             [01;31m[K^[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:70:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[Ktype name[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:72:[m[K [01;31m[Kerror: [m[K‘[01m[KserverGoalHandle[m[K’ was not declared in this scope
+   32 |  void acceptedCallback(const std;:shared_ptr<rclcpp_action;:[01;31m[KserverGoalHandle[m[K<alexa_msgs::action::Fibonacci>> goal_handle){
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:118:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>>[m[K’ token
+   32 | clcpp_action;:serverGoalHandle<alexa_msgs::action::Fibonacci[01;31m[K>>[m[K goal_handle){
+      |                                                             [01;31m[K^~[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:121:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ was not declared in this scope
+   32 | pp_action;:serverGoalHandle<alexa_msgs::action::Fibonacci>> [01;31m[Kgoal_handle[m[K){
+      |                                                             [01;31m[K^~~~~~~~~~~[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:121:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[Ktype name[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:121:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   32 | pp_action;:serverGoalHandle<alexa_msgs::action::Fibonacci>> [01;31m[Kgoal_handle[m[K){
+      |                                                             [01;31m[K^~~~~~~~~~~[m[K
+      |                                                                        [32m[K;[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:32:132:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K)[m[K’ token
+   32 | _action;:serverGoalHandle<alexa_msgs::action::Fibonacci>> goal_handle[01;31m[K)[m[K{
+      |                                                                      [01;31m[K^[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:10:77:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Krclcpp::NodeOptions(rcutils_get_default_allocator())[m[K’ from ‘[01m[Krclcpp::NodeOptions[m[K’ to ‘[01m[Kconst int&[m[K’
+   10 | cit SimpleActionServer(const::NodeOptions& options =rclcpp::[01;31m[KNodeOptions()[m[K) : Node("simple_action_server", options)
+      |                                                             [01;31m[K^~~~~~~~~~~~~[m[K
+      |                                                             [01;31m[K|[m[K
+      |                                                             [01;31m[Krclcpp::NodeOptions[m[K
+
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:[m[K In constructor ‘[01m[Kalexa_cpp_example::SimpleActionServer::SimpleActionServer(const int&)[m[K’:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:10:130:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::Node(const char [21], const int&)[m[K’
+   10 | options =rclcpp::NodeOptions()) : Node("simple_action_server", options[01;31m[K)[m[K
+      |                                                                       [01;31m[K^[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1294:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::Node(const rclcpp::Node&, const string&)[m[K’
+ 1294 |   [01;36m[KNode[m[K(
+      |   [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1295:18:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst char [21][m[K’ to ‘[01m[Kconst rclcpp::Node&[m[K’
+ 1295 |     [01;36m[Kconst Node & other[m[K,
+      |     [01;36m[K~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:101:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::Node(const string&, const string&, const rclcpp::NodeOptions&)[m[K’
+  101 |   explicit [01;36m[KNode[m[K(
+      |            [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:103:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[Kconst int[m[K’ to ‘[01m[Kconst string&[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>&[m[K’}
+  103 |     [01;36m[Kconst std::string & namespace_[m[K,
+      |     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:89:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::Node(const string&, const rclcpp::NodeOptions&)[m[K’
+   89 |   explicit [01;36m[KNode[m[K(
+      |            [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:91:25:[m[K [01;36m[Knote: [m[K  no known conversion for argument 2 from ‘[01m[Kconst int[m[K’ to ‘[01m[Kconst rclcpp::NodeOptions&[m[K’
+   91 |     [01;36m[Kconst NodeOptions & options = NodeOptions()[m[K);
+      |     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:11:12:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K([m[K’ token
+   11 |            [01;31m[K([m[K
+      |            [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse alexa_cpp_example::SimpleActionServer::goalCallback(int)[m[K’:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K;[m[K’ token
+   26 |                   RCLCPP_INFO_STREAM(rclcpp[01;31m[K;[m[K:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                            [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:19:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   26 |                   [01;31m[KR[m[KCLCPP_INFO_STREAM(rclcpp;:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                   [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:19:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   26 |                   [01;31m[KR[m[KCLCPP_INFO_STREAM(rclcpp;:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                   [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:19:[m[K [01;31m[Kerror: [m[Kwrong number of template arguments (1, should be 2)
+   26 |                   [01;31m[KR[m[KCLCPP_INFO_STREAM(rclcpp;:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                   [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/bits/move.h:57[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_pair.h:59[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_algobase.h:64[m[K,
+                 from [01m[K/usr/include/c++/11/memory:63[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/usr/include/c++/11/type_traits:614:12:[m[K [01;36m[Knote: [m[Kprovided for ‘[01m[Ktemplate<class, class> struct std::is_same[m[K’
+  614 |     struct [01;36m[Kis_same[m[K;
+      |            [01;36m[K^~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ before ‘[01m[K;[m[K’ token
+   26 |                   RCLCPP_INFO_STREAM(rclcpp[01;31m[K;[m[K:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                            [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected string-literal before ‘[01m[K;[m[K’ token
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:19:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   26 |                   [01;36m[KRCLCPP_INFO_STREAM[m[K(rclcpp;:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:45:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K:[m[K’ token
+   26 |                   RCLCPP_INFO_STREAM(rclcpp;[01;31m[K:[m[Kget-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                             [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:107:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal[m[K’ was not declared in this scope
+   26 | et-logger("rclcpp"), "received goal request with order " << [01;31m[Kgoal[m[K->order);
+      |                                                             [01;31m[K^~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:1[m[K:
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K;[m[K’ token
+   26 |                   RCLCPP_INFO_STREAM(rclcpp[01;31m[K;[m[K:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                            [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:19:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   26 |                   [01;36m[KRCLCPP_INFO_STREAM[m[K(rclcpp;:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   26 |                   RCLCPP_INFO_STREAM(rclcpp[01;31m[K;[m[K:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                            [01;31m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:19:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   26 |                   [01;36m[KRCLCPP_INFO_STREAM[m[K(rclcpp;:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:44:[m[K [01;35m[Kwarning: [m[Ksuggest braces around empty body in an ‘[01m[Kif[m[K’ statement [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wempty-body-Wempty-body]8;;[m[K]
+   26 |                   RCLCPP_INFO_STREAM(rclcpp[01;35m[K;[m[K:get-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                            [01;35m[K^[m[K
+[01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:26:45:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K:[m[K’ token
+   26 |                   RCLCPP_INFO_STREAM(rclcpp;[01;31m[K:[m[Kget-logger("rclcpp"), "received goal request with order " << goal->order);
+      |                                             [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/action_server.dir/build.make:76: CMakeFiles/action_server.dir/src/action_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/action_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

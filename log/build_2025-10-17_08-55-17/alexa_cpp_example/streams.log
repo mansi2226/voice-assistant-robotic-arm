@@ -1,0 +1,25 @@
+[0.014s] Invoking command in '/home/workspace/alexa/build/alexa_cpp_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12
+[0.063s] [35m[1mConsolidate compiler generated dependencies of target simple_moveit_interface[0m
+[0.075s] [ 25%] [32mBuilding CXX object CMakeFiles/action_server.dir/src/action_server.cpp.o[0m
+[0.088s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_moveit_interface.dir/src/simple_moveit_interface.cpp.o[0m
+[0.243s] [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/action_server.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Krclcpp_action/rclcpp_action.hpp: No such file or directory
+[0.243s]     2 | #include [01;31m[K<rclcpp_action/rclcpp_action.hpp>[m[K
+[0.244s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.244s] compilation terminated.
+[0.249s] gmake[2]: *** [CMakeFiles/action_server.dir/build.make:76: CMakeFiles/action_server.dir/src/action_server.cpp.o] Error 1
+[0.250s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/action_server.dir/all] Error 2
+[0.250s] gmake[1]: *** Waiting for unfinished jobs....
+[2.935s] [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/simple_moveit_interface.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[2.935s] [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/simple_moveit_interface.cpp:43:29:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+[2.935s]    43 |     rclcpp::init(argc, argv)
+[2.935s]       |                             [01;31m[K^[m[K
+[2.935s]       |                             [32m[K;[m[K
+[2.935s]    44 |     [32m[Kstd[m[K::shared_ptr<rclcpp::Node> node = rclcpp::Node::make_shared("simple_moveit_interface");
+[2.935s]       |     [32m[K~~~[m[K                      
+[2.938s] [01m[K/home/workspace/alexa/src/alexa_cpp_example/src/simple_moveit_interface.cpp:46:16:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+[2.938s]    46 |     move_robot([01;31m[Knode[m[K);
+[2.938s]       |                [01;31m[K^~~~[m[K
+[4.342s] gmake[2]: *** [CMakeFiles/simple_moveit_interface.dir/build.make:76: CMakeFiles/simple_moveit_interface.dir/src/simple_moveit_interface.cpp.o] Error 1
+[4.343s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/simple_moveit_interface.dir/all] Error 2
+[4.343s] gmake: *** [Makefile:146: all] Error 2
+[4.346s] Invoked command in '/home/workspace/alexa/build/alexa_cpp_example' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_cpp_example -- -j12 -l12

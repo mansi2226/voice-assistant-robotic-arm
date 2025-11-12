@@ -1,0 +1,9 @@
+/home/workspace/alexa/build/alexa_description/CMakeFiles/uninstall.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/alexa_description_uninstall.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/test.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/edit_cache.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/rebuild_cache.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/list_install_components.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/install.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/install/local.dir
+/home/workspace/alexa/build/alexa_description/CMakeFiles/install/strip.dir

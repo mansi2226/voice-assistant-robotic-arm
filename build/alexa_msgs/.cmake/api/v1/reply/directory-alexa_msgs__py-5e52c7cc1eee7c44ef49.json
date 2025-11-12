@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "alexa_msgs__py",
+		"source" : "/home/workspace/alexa/build/alexa_msgs/alexa_msgs__py"
+	}
+}

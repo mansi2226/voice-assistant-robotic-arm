@@ -1,0 +1,5 @@
+[console_scripts]
+parameter_node = alexa_py_example.parameter_node:main
+publisher_node = alexa_py_example.publisher_node:main
+subscriber_node = alexa_py_example.subscriber_node:main
+

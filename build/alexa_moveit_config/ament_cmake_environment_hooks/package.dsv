@@ -1,0 +1,4 @@
+source;share/alexa_moveit_config/local_setup.bash
+source;share/alexa_moveit_config/local_setup.dsv
+source;share/alexa_moveit_config/local_setup.sh
+source;share/alexa_moveit_config/local_setup.zsh

@@ -1,0 +1,9 @@
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/uninstall.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/alexa_controller_uninstall.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/test.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/edit_cache.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/rebuild_cache.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/list_install_components.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/install.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/install/local.dir
+/home/workspace/alexa/build/alexa_controller/CMakeFiles/install/strip.dir

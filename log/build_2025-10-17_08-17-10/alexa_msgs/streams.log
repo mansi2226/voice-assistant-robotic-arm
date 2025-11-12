@@ -1,0 +1,23 @@
+[0.023s] Invoking command in '/home/workspace/alexa/build/alexa_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/workspace/ros_ws/install/my_robot_control:/home/workspace/alexa/install/alexa_py_example:/home/workspace/my_robot/install/ball_tracker:/home/workspace/mici_ws/install/py_srvcli:/home/workspace/mici_ws/install/py_pubsub:/home/workspace/mici_ws/install/py_parameter:/home/workspace/mici_ws/install/py_launch_exam:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/workspace/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/workspace/alexa/build/alexa_msgs -- -j12 -l12
+[0.401s] [  3%] Built target alexa_msgs__cpp
+[0.401s] [ 12%] Built target alexa_msgs__rosidl_generator_c
+[0.401s] [ 12%] Built target ament_cmake_python_copy_alexa_msgs
+[0.401s] [ 22%] Built target alexa_msgs__rosidl_typesupport_cpp
+[0.402s] [ 41%] Built target alexa_msgs__rosidl_typesupport_fastrtps_cpp
+[0.402s] [ 41%] Built target alexa_msgs__rosidl_typesupport_introspection_cpp
+[0.402s] [ 51%] Built target alexa_msgs__rosidl_typesupport_introspection_c
+[0.402s] [ 61%] Built target alexa_msgs__rosidl_typesupport_fastrtps_c
+[0.402s] [ 70%] Built target alexa_msgs__rosidl_typesupport_c
+[0.402s] [ 70%] Built target alexa_msgs
+[0.402s] [ 74%] Built target alexa_msgs__py
+[0.402s] [ 80%] Built target alexa_msgs__rosidl_generator_py
+[0.402s] [ 93%] Built target alexa_msgs__rosidl_typesupport_introspection_c__pyext
+[0.402s] [ 93%] Built target alexa_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.402s] [100%] Built target alexa_msgs__rosidl_typesupport_c__pyext
+[0.403s] running egg_info
+[0.403s] writing alexa_msgs.egg-info/PKG-INFO
+[0.403s] writing dependency_links to alexa_msgs.egg-info/dependency_links.txt
+[0.403s] writing top-level names to alexa_msgs.egg-info/top_level.txt
+[0.403s] reading manifest file 'alexa_msgs.egg-info/SOURCES.txt'
+[0.403s] writing manifest file 'alexa_msgs.egg-info/SOURCES.txt'
+[0.403s] [100%] Built target ament_cmake_python_build_alexa_msgs_egg
